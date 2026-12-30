@@ -1,7 +1,7 @@
 import {build,validate} from './fill.mjs';
 import why from './explain.mjs';
-import * as pdfjs from './vendor/pdf.min.mjs';
-pdfjs.GlobalWorkerOptions.workerSrc='vendor/pdf.worker.min.mjs';
+import * as pdfjs from './pdf.min.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc='pdf.worker.min.mjs';
 const $=s=>document.querySelector(s),L=(s,e)=>lang==='sw'?s:e;
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r});
 let home=true,months='3',lang='sw',step=0,d={},errors=[],read={},pdf,url,blob,mail='';
