@@ -1,0 +1,43 @@
+<!doctype html><html lang="sw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FBC | Mkataba wa Kupangisha Chumba cha Biashara</title><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10343b;--teal:#0b7a75;--gold:#ffb627;--coral:#e8505b;--bg:#eef8f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{background:var(--ink);color:#fff;padding:16px;display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:6px solid var(--gold)}
+h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.2;margin:0}h1{font-size:19px}h2{margin-bottom:12px}
+main{max-width:720px;margin:auto;padding:16px}#view{animation:in .3s}@keyframes in{from{opacity:0;transform:translateX(12px)}}@media(prefers-reduced-motion:reduce){#view{animation:none}}
+button,.btn{font:700 15px system-ui;border:0;border-radius:10px;padding:12px 18px;background:var(--teal);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+button.alt{background:#cfe9e5;color:var(--ink)}button:disabled{opacity:.5}
+#menu{position:absolute;right:12px;top:62px;background:#fff;padding:8px;border-radius:12px;box-shadow:0 6px 20px #0003;display:grid;gap:6px;z-index:2}[hidden]{display:none!important}
+label{display:block;font-weight:700;margin:14px 0 4px}input:not([type=radio],[type=checkbox]),select{width:100%;padding:12px;font:inherit;border:2px solid #b8d8d3;border-radius:10px;background:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:8px}.opts label{margin:0;background:#fff;border:2px solid #b8d8d3;border-radius:10px;padding:12px;cursor:pointer}.opts label:has(:checked){border-color:var(--coral);background:#fff0f1}
+.bad{color:#b4202c;font-weight:700;font-size:14px}[aria-invalid=true]{border-color:var(--coral)!important}
+progress{width:100%;height:10px;accent-color:var(--coral)}
+article{background:#fff;border-radius:12px;padding:14px;margin:12px 0}article .law{font-family:Georgia,serif}article .why{border-left:5px solid var(--gold);padding-left:10px}
+canvas{width:100%;margin:8px 0;box-shadow:0 2px 12px #0002;background:#fff}.row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+body{background:linear-gradient(160deg,#fff4d6,#e3f7f4 45%,#fde7ee) fixed}
+header{background:linear-gradient(100deg,#4b2a85,#0b7a75);border-image:linear-gradient(90deg,#ffb627,#e8505b,#8b5cf6,#14b8a6) 1}
+button,.btn{background:linear-gradient(100deg,#c2255c,#6d3fc4);transition:transform .15s}button:hover,.btn:hover{transform:translateY(-2px)}button.alt{background:#fff;border:2px solid #6d3fc4}button.on{background:#0b7a75}
+.hero{background:linear-gradient(130deg,#6d3fc4,#c2255c);color:#fff;padding:26px 20px;border-radius:22px;margin-bottom:22px}.hero h2{font-size:28px}.hero button{background:#ffb627;color:#10343b}
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.tile{background:#fff;border-radius:14px;padding:14px;border-top:6px solid #ffb627;cursor:pointer}.tile:nth-child(2){border-color:#0b7a75}.tile:nth-child(3){border-color:#c2255c}.tile:nth-child(4){border-color:#6d3fc4}.tile summary{font-weight:700}.tile span{font-size:24px;margin-right:8px}
+.calc{background:#fff;border-radius:18px;padding:16px;margin:20px 0;text-align:center}.calc .row{justify-content:center}.sum{font:800 34px 'Bricolage Grotesque',system-ui;color:#c2255c;margin:0}
+article:nth-of-type(odd){border-top:5px solid #6d3fc4}article:nth-of-type(even){border-top:5px solid #0b7a75}
+:root{--ink:#eaf2ff;--teal:#1d4ed8;--coral:#38bdf8;--gold:#f5c451}
+body{background:radial-gradient(900px 500px at 80% -10%,#1e4fa8 0,transparent 60%),radial-gradient(700px 500px at -10% 60%,#0e3a7a 0,transparent 60%),#050d1f fixed;min-height:100vh}
+header{background:#071430ee;box-shadow:0 8px 30px #0008;border-image:linear-gradient(90deg,#050d1f,#38bdf8,#f5c451,#38bdf8,#050d1f) 1}
+button,.btn{background:linear-gradient(100deg,#1d4ed8,#0ea5e9);box-shadow:0 4px 18px #0ea5e955;color:#fff}button.alt{background:#0d2146;border:1px solid #3b82f6;color:#eaf2ff}button.on,.hero button{background:#f5c451;color:#071430}
+.hero{background:linear-gradient(120deg,#0b1f4d,#163e8f,#0b1f4d);background-size:200% 100%;animation:sheen 9s ease-in-out infinite alternate;border:1px solid #38bdf866;box-shadow:0 20px 60px #0009}@keyframes sheen{to{background-position:100% 0}}
+.tile,.calc,article,.opts label,#menu{background:#0c1c3dee;color:#eaf2ff;box-shadow:0 10px 30px #0006}.opts label:has(:checked){background:#173a75;border-color:#f5c451}
+input:not([type=radio],[type=checkbox]),select{background:#0d2146;color:#eaf2ff;border-color:#2b5aa8;color-scheme:dark}.sum{color:#f5c451}.bad{color:#ff9b9b}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.opts label{font-size:17px;padding:18px;border-radius:16px;transition:transform .2s}.opts label:hover{transform:scale(1.03)}.opts label:has(:checked){box-shadow:0 0 24px #f5c45188;transform:scale(1.04)}.opts input{width:20px;height:20px;accent-color:#f5c451;vertical-align:-3px}
+.hero button,.start{animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 30px #f5c451}}.tile{animation:pop .6s backwards}.tile:nth-child(2){animation-delay:.12s}.tile:nth-child(3){animation-delay:.24s}.tile:nth-child(4){animation-delay:.36s}@keyframes pop{from{opacity:0;transform:scale(.7)}}.bounce{display:inline-block;animation:hop 1.4s infinite}@keyframes hop{50%{transform:translateY(-7px)}}
+.sigbox{border:2px dashed #38bdf8;border-radius:16px;padding:14px;margin:16px 0}.sigbox img{display:block;background:#fff;max-width:100%;max-height:110px;margin:10px 0;border-radius:8px}
+.confetti{position:fixed;top:-30px;font-style:normal;font-size:24px;pointer-events:none;animation:fall 2.8s linear forwards}@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti{display:none}}
+.line{background:#fff;color:#000;border-radius:8px;padding:10px;margin:10px 0;display:flex;align-items:flex-end;gap:6px}.line img{margin:0!important;max-height:60px!important;max-width:75%!important;border-bottom:2px solid #000;border-radius:0!important}
+</style></head><body>
+<header><h1>Mkataba wa Kupangisha Chumba cha Biashara</h1><button id="globe" aria-label="Language / Lugha" aria-expanded="false">🌐</button></header>
+<div id="menu" hidden><button class="alt" data-l="en">English</button><button class="alt" data-l="sw">Kiswahili</button></div>
+<main><progress id="bar" max="7" value="1"></progress><div id="stepname"></div><div id="view"></div></main>
+<script src="config.js"></script><script src="vendor/pdf-lib.min.js"></script><script type="module" src="app.mjs"></script></body></html>
